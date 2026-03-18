@@ -1,0 +1,45 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>学生分布 マップマッピング</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div id="map-container">
+        <div id="map"></div>
+        <div class="glass-panel">
+            <h1>📍 学生分布マップ</h1>
+            <p>学生の住所データをGoogleマップ上にマッピングします。男女でピンの色が異なります。</p>
+            
+            <div class="input-group">
+                <input type="text" id="api-key" placeholder="Google Maps APIキー" autocomplete="off">
+                <button id="load-btn">データをマッピング</button>
+            </div>
+
+            <div id="progress-container">
+                <div class="progress-bar">
+                    <div class="progress" id="progress"></div>
+                </div>
+                <div class="status-text" id="status-text">待機中...</div>
+            </div>
+
+            <div class="legend">
+                <div class="legend-item">
+                    <span class="legend-pin">
+                        <svg viewBox="0 0 24 24" fill="#2196F3"><path d="M12 2C8.13 2 5 5.13 5 9c0 5.25 7 13 7 13s7-7.75 7-13c0-3.87-3.13-7-7-7zm0 9.5c-1.38 0-2.5-1.12-2.5-2.5s1.12-2.5 2.5-2.5 2.5 1.12 2.5 2.5-1.12 2.5-2.5 2.5z"/></svg>
+                    </span> 男
+                </div>
+                <div class="legend-item">
+                    <span class="legend-pin">
+                        <svg viewBox="0 0 24 24" fill="#E91E63"><path d="M12 2C8.13 2 5 5.13 5 9c0 5.25 7 13 7 13s7-7.75 7-13c0-3.87-3.13-7-7-7zm0 9.5c-1.38 0-2.5-1.12-2.5-2.5s1.12-2.5 2.5-2.5 2.5 1.12 2.5 2.5-1.12 2.5-2.5 2.5z"/></svg>
+                    </span> 女
+                </div>
+            </div>
+        </div>
+    </div>
+    
+    <script src="script.js"></script>
+</body>
+</html>
